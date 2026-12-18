@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn>=0.13
+streamlit
+jupyter
