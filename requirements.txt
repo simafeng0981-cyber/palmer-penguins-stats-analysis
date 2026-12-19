@@ -1,6 +1,6 @@
 pandas
 numpy
-scipys
+scipy
 matplotlib
 seaborn>=0.13
 streamlit
