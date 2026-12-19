@@ -4,7 +4,7 @@ URL="https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/ext
 st.set_page_config("Penguin Lab",layout="wide"); st.title("🐧 Penguin Lab")
 df=st.cache_data(pd.read_csv)(URL); d=df.dropna()
 num=["bill_length_mm","bill_depth_mm","flipper_length_mm","body_mass_g"]
-t1,t2,t3,t4=st.tabs(["Data Explorer","Visuals","Probability","Hypothesis Lab"])
+t1,t2,t3,t4=st.tabs(["Data Explorer", "Visuals", "Probability", "Hypothesis Lab"])
 with t1:
     sp=st.multiselect("Species",sorted(d.species.unique()),sorted(d.species.unique()))
     v=df[df.species.isin(sp)]
