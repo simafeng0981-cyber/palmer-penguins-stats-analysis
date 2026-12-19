@@ -42,4 +42,4 @@ with t4:
         c2=st.selectbox("Second variable",num,2); res=(stats.pearsonr if test=="Pearson" else stats.spearmanr)(d[c],d[c2])
         p=res.pvalue; st.write(f"r = {res.statistic:.3f}")
     st.metric("P-value",f"{p:.3g}")
-    st.success("Significant: reject H0") if p<alpha else st.info("Not significant: fail to reject H0")
+    st.success( "Significant: reject H0") if p<alpha else st.info("Not significant: fail to reject H0" )
